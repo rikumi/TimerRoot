@@ -336,7 +336,7 @@ public class UserService extends IUserService.Stub {
             synchronized (rootOutput) { rootOutput.setLength(0); }
             readingRootLog = true;
             ProcessBuilder pb = new ProcessBuilder(
-                    "/system/bin/sh", "-c", BIN + " " + confArg() + " shell");
+                    "/system/bin/sh", "-c", BIN + " " + confArg() + " fake");
             pb.directory(new File("/data/local/tmp"));
             pb.redirectErrorStream(true);
             rootProcess = pb.start();
